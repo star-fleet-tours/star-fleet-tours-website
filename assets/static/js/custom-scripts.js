@@ -22,7 +22,7 @@ https://opensource.org/licenses/MIT
     // Otherwise, specify the absence of a missionOverride:
     const missionOverride = {
         missionName: "Starship Flight 16",
-        launchAt: 1, // the UNIX timestamp of the projected T-0 time
+        launchAt: 1797800400, // the UNIX timestamp of the projected T-0 time
         limitTwoWeeks: false,
     };
     // const missionOverride = null;
